@@ -1,5 +1,5 @@
 # 💫 About Me:
-Front-End Developer focused on building responsive, scalable, and user-friendly web applications using modern technologies like HTML, CSS, JavaScript, and React.
+Front-End Developer focused on building responsive, scalable, and user-friendly web applications using modern technologies like HTML, CSS, JavaScript, and Next.js.
 
 
 ## 🌐 Socials:
